@@ -1,0 +1,6 @@
+.conteudo {
+  position: sticky;
+  top: 0;
+  background-color: #007bff;
+  max-width: 500px;
+}

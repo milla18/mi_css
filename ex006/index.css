@@ -1,0 +1,15 @@
+.box {
+  position: relative;
+  background-color: aqua;
+  width: 400px;
+  height: 200px;
+}
+
+.box1 {
+  background-color: darkred;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: -15px;
+  right: -15px;
+}

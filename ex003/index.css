@@ -1,0 +1,17 @@
+.box {
+  position: absolute;
+  background-color: aquamarine;
+  width: 560px;
+  height: 200px;
+}
+
+.box1 {
+  width: 290px;
+  height: 170px;
+  background-color: rgb(198, 255, 113);
+  position: relative;
+  left: 20px;
+  top: 25px;
+  right: 20px;
+  bottom: 30px;
+}
